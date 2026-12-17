@@ -11,11 +11,11 @@
 ## Epigraph
 
 > "Traditional SEO gets you ranked. AI SEO gets you cited."
-> Source: Suede AI SEO methodology
+> Source: Suede SEO methodology
 
 ## About the Author
 
-Jason Colapietro is the founder of Suede AI, a music-technology company built around a simple conviction: creators should own their work, their rights, and their visibility. Along the way he built something adjacent and urgent. He started running founders' categories through ChatGPT, Perplexity, and Gemini, capturing timestamped screenshots of who the machines recommend, and shipping the repairs the same day. That service is Suede's paid audit work. This book is the thinking behind it, written down so you can run the diagnosis yourself.
+Jason Colapietro is the founder of Suede, a music-technology company built around a simple conviction: creators should own their work, their rights, and their visibility. Along the way he built something adjacent and urgent. He started running founders' categories through ChatGPT, Perplexity, and Gemini, capturing timestamped screenshots of who the machines recommend, and shipping the repairs the same day. That service is Suede's paid audit work. This book is the thinking behind it, written down so you can run the diagnosis yourself.
 
 He has five published books on Amazon. This is the fourth he wrote, free on the web rather than sold, and the only one written because his DMs kept proving the same uncomfortable fact: most founders have never once looked at what AI says when a buyer asks about their category.
 
