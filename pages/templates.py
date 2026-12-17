@@ -80,7 +80,7 @@ def _site_graph(publication: Publication, page_url: str, page_name: str) -> dict
                 "name": publication.author,
                 "alternateName": "Johnny Suede",
                 "url": AUTHOR_HOME,
-                "jobTitle": "Founder and CEO, Suede AI",
+                "jobTitle": "Founder and CEO, Suede",
                 "worksFor": [
                     {"@id": "https://suedeai.ai/#organization"},
                     {"@id": "https://jcinvestmentgroup.ventures/#organization"},

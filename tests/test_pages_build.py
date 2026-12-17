@@ -148,7 +148,7 @@ class PagesBuildTests(unittest.TestCase):
                 "name": "Jason Colapietro",
                 "alternateName": "Johnny Suede",
                 "url": "https://jasoncolapietro.com/",
-                "jobTitle": "Founder and CEO, Suede AI",
+                "jobTitle": "Founder and CEO, Suede",
                 "worksFor": [
                     {"@id": "https://suedeai.ai/#organization"},
                     {"@id": "https://jcinvestmentgroup.ventures/#organization"},
